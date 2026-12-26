@@ -1,0 +1,312 @@
+{
+  "random_state": 42,
+  "n_splits": 5,
+  "schema_note": "VF file is an all-glaucoma cohort: Models A (VF) & B (OCT) trained on PLR2 progression (within glaucoma). PAPILA provides healthy/glaucoma labels: Model C (clinical) trained on Diagnosis = glaucoma vs healthy.",
+  "fusion_weights": {
+    "vf": 1.0,
+    "oct": 1.0,
+    "risk": 1.0
+  },
+  "models": {
+    "visual_field": {
+      "metrics": {
+        "model": "Model A \u2014 Visual Field",
+        "n_samples": 263,
+        "n_patients": 144,
+        "n_progressors": 40,
+        "folds": [
+          {
+            "auc": 0.3282828282828283,
+            "f1": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "tp": 0,
+            "tn": 44,
+            "fp": 0,
+            "fn": 9,
+            "fold": 1,
+            "n_train": 210,
+            "n_test": 53
+          },
+          {
+            "auc": 0.5411255411255411,
+            "f1": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "tp": 0,
+            "tn": 42,
+            "fp": 0,
+            "fn": 11,
+            "fold": 2,
+            "n_train": 210,
+            "n_test": 53
+          },
+          {
+            "auc": 0.5291666666666667,
+            "f1": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "tp": 0,
+            "tn": 48,
+            "fp": 0,
+            "fn": 5,
+            "fold": 3,
+            "n_train": 210,
+            "n_test": 53
+          },
+          {
+            "auc": 0.2984126984126984,
+            "f1": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "tp": 0,
+            "tn": 45,
+            "fp": 0,
+            "fn": 7,
+            "fold": 4,
+            "n_train": 211,
+            "n_test": 52
+          },
+          {
+            "auc": 0.35511363636363635,
+            "f1": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "tp": 0,
+            "tn": 44,
+            "fp": 0,
+            "fn": 8,
+            "fold": 5,
+            "n_train": 211,
+            "n_test": 52
+          }
+        ],
+        "aggregate": {
+          "auc": 0.41042027417027416,
+          "auc_std": 0.10347526638789745,
+          "f1": 0.0,
+          "f1_std": 0.0,
+          "sensitivity": 0.0,
+          "sensitivity_std": 0.0,
+          "specificity": 1.0,
+          "specificity_std": 0.0
+        },
+        "oof": {
+          "auc": 0.3660313901345291,
+          "f1": 0.0,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "tp": 0,
+          "tn": 223,
+          "fp": 0,
+          "fn": 40
+        }
+      },
+      "artifact": {
+        "path": "C:\\Users\\MyPc\\Desktop\\Glaucoma-project\\models\\model_vf.joblib",
+        "n_features": 67,
+        "n_samples": 263
+      }
+    },
+    "oct_rnfl": {
+      "metrics": {
+        "model": "Model B \u2014 OCT RNFL",
+        "n_samples": 263,
+        "n_patients": 144,
+        "n_progressors": 40,
+        "folds": [
+          {
+            "auc": 0.3952020202020202,
+            "f1": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "tp": 0,
+            "tn": 44,
+            "fp": 0,
+            "fn": 9,
+            "fold": 1,
+            "n_train": 210,
+            "n_test": 53
+          },
+          {
+            "auc": 0.5075757575757576,
+            "f1": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "tp": 0,
+            "tn": 42,
+            "fp": 0,
+            "fn": 11,
+            "fold": 2,
+            "n_train": 210,
+            "n_test": 53
+          },
+          {
+            "auc": 0.49375,
+            "f1": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "tp": 0,
+            "tn": 48,
+            "fp": 0,
+            "fn": 5,
+            "fold": 3,
+            "n_train": 210,
+            "n_test": 53
+          },
+          {
+            "auc": 0.6015873015873016,
+            "f1": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "tp": 0,
+            "tn": 45,
+            "fp": 0,
+            "fn": 7,
+            "fold": 4,
+            "n_train": 211,
+            "n_test": 52
+          },
+          {
+            "auc": 0.4914772727272727,
+            "f1": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "tp": 0,
+            "tn": 44,
+            "fp": 0,
+            "fn": 8,
+            "fold": 5,
+            "n_train": 211,
+            "n_test": 52
+          }
+        ],
+        "aggregate": {
+          "auc": 0.49791847041847037,
+          "auc_std": 0.06549812832370885,
+          "f1": 0.0,
+          "f1_std": 0.0,
+          "sensitivity": 0.0,
+          "sensitivity_std": 0.0,
+          "specificity": 1.0,
+          "specificity_std": 0.0
+        },
+        "oof": {
+          "auc": 0.4602017937219731,
+          "f1": 0.0,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "tp": 0,
+          "tn": 223,
+          "fp": 0,
+          "fn": 40
+        }
+      },
+      "artifact": {
+        "path": "C:\\Users\\MyPc\\Desktop\\Glaucoma-project\\models\\model_oct.joblib",
+        "n_features": 1,
+        "n_samples": 263
+      }
+    },
+    "clinical_risk": {
+      "metrics": {
+        "model": "Model C \u2014 Clinical Risk",
+        "n_samples": 420,
+        "n_patients": 210,
+        "n_progressors": 87,
+        "folds": [
+          {
+            "auc": 0.6404858299595142,
+            "f1": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 0.9230769230769231,
+            "tp": 0,
+            "tn": 60,
+            "fp": 5,
+            "fn": 19,
+            "fold": 1,
+            "n_train": 336,
+            "n_test": 84
+          },
+          {
+            "auc": 0.6204081632653061,
+            "f1": 0.19047619047619047,
+            "sensitivity": 0.14285714285714285,
+            "specificity": 0.9285714285714286,
+            "tp": 2,
+            "tn": 65,
+            "fp": 5,
+            "fn": 12,
+            "fold": 2,
+            "n_train": 336,
+            "n_test": 84
+          },
+          {
+            "auc": 0.8299632352941176,
+            "f1": 0.34782608695652173,
+            "sensitivity": 0.25,
+            "specificity": 0.9558823529411765,
+            "tp": 4,
+            "tn": 65,
+            "fp": 3,
+            "fn": 12,
+            "fold": 3,
+            "n_train": 336,
+            "n_test": 84
+          },
+          {
+            "auc": 0.5425101214574898,
+            "f1": 0.20689655172413793,
+            "sensitivity": 0.15789473684210525,
+            "specificity": 0.8923076923076924,
+            "tp": 3,
+            "tn": 58,
+            "fp": 7,
+            "fn": 16,
+            "fold": 4,
+            "n_train": 336,
+            "n_test": 84
+          },
+          {
+            "auc": 0.8412955465587044,
+            "f1": 0.18181818181818182,
+            "sensitivity": 0.10526315789473684,
+            "specificity": 0.9846153846153847,
+            "tp": 2,
+            "tn": 64,
+            "fp": 1,
+            "fn": 17,
+            "fold": 5,
+            "n_train": 336,
+            "n_test": 84
+          }
+        ],
+        "aggregate": {
+          "auc": 0.6949325793070266,
+          "auc_std": 0.11950425849883672,
+          "f1": 0.1854034021950064,
+          "f1_std": 0.1106852226210885,
+          "sensitivity": 0.131203007518797,
+          "sensitivity_std": 0.0810531895582507,
+          "specificity": 0.936890756302521,
+          "specificity_std": 0.03126021013344383
+        },
+        "oof": {
+          "auc": 0.6824410617514065,
+          "f1": 0.18487394957983194,
+          "sensitivity": 0.12643678160919541,
+          "specificity": 0.9369369369369369,
+          "tp": 11,
+          "tn": 312,
+          "fp": 21,
+          "fn": 76
+        }
+      },
+      "artifact": {
+        "path": "C:\\Users\\MyPc\\Desktop\\Glaucoma-project\\models\\model_risk.joblib",
+        "n_features": 8,
+        "n_samples": 420
+      }
+    }
+  }
+}
